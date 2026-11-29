@@ -4,16 +4,16 @@ go 1.27.0
 
 require (
 	cuelang.org/go v0.17.1
-	filippo.io/age v1.3.1
+	filippo.io/age v1.3.2
 	github.com/btcsuite/btcd/btcutil v1.2.0
 	github.com/dop251/goja v0.0.0-20261127213540-516d13cfa287
 	github.com/evanw/esbuild v0.28.2
-	github.com/fetchurl/fetchurl v0.0.0-20261118141047-28c2ace880da
-	github.com/lewtec/lewkit v0.0.0-20260919021727-9afff96741ba
+	github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c
+	github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a
 	github.com/stellar/go v0.0.0-20251023205731-8cd5ab33bcdd
 	github.com/tetratelabs/wazero v1.12.0
 	github.com/tyler-smith/go-bip39 v1.1.0
-	golang.org/x/crypto v0.56.0
+	golang.org/x/crypto v0.57.0
 )
 
 require (
@@ -30,6 +30,7 @@ require (
 	github.com/clipperhouse/uax29/v2 v2.7.0 // indirect
 	github.com/cockroachdb/apd/v3 v3.2.3 // indirect
 	github.com/dlclark/regexp2/v2 v2.11.0 // indirect
+	github.com/ebitengine/purego v0.11.0 // indirect
 	github.com/emicklei/proto v1.14.3 // indirect
 	github.com/go-sourcemap/sourcemap v2.1.3+incompatible // indirect
 	github.com/google/pprof v0.0.0-20230207041349-798e818bf904 // indirect
@@ -46,9 +47,11 @@ require (
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba // indirect
-	golang.org/x/net v0.57.0 // indirect
-	golang.org/x/sync v0.24.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/image v0.42.0 // indirect
+	golang.org/x/net v0.59.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.48.0 // indirect
+	golang.org/x/term v0.46.0 // indirect
 	golang.org/x/text v0.43.0 // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 )
