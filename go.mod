@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	cuelang.org/go v0.17.1
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/btcsuite/btcd/btcutil v1.2.0
 	github.com/dop251/goja v0.0.0-20261127213540-516d13cfa287
 	github.com/evanw/esbuild v0.28.2
