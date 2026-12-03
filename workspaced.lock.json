@@ -19,8 +19,8 @@
       "ref": "github:nodejs/node",
       "depName": "nodejs/node",
       "packageName": "https://github.com/nodejs/node",
-      "currentValue": "v24.22.2",
-      "currentDigest": "f7f273a9bb6445f6f7fb6349105e7532972045fb",
+      "currentValue": "v24.23.0",
+      "currentDigest": "77ab945455a12bfcef0b1dc6c4a0b1dc6c76cee5",
       "datasource": "git-refs"
     },
     {
