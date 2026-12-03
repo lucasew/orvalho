@@ -9,7 +9,7 @@ require (
 	github.com/dop251/goja v0.0.0-20261127213540-516d13cfa287
 	github.com/evanw/esbuild v0.28.2
 	github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c
-	github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a
+	github.com/lewtec/lewkit v0.0.0-20261202162719-f7df706e0f44
 	github.com/stellar/go v0.0.0-20251023205731-8cd5ab33bcdd
 	github.com/tetratelabs/wazero v1.12.0
 	github.com/tyler-smith/go-bip39 v1.1.0
