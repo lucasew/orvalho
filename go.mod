@@ -10,7 +10,7 @@ require (
 	github.com/evanw/esbuild v0.28.2
 	github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c
 	github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a
-	github.com/stellar/go v0.0.0-20251023205731-8cd5ab33bcdd
+	github.com/stellar/go v0.0.0-20251210100531-aab2ea4aca88
 	github.com/tetratelabs/wazero v1.12.0
 	github.com/tyler-smith/go-bip39 v1.1.0
 	golang.org/x/crypto v0.59.0
