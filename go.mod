@@ -6,7 +6,7 @@ require (
 	cuelang.org/go v0.17.1
 	filippo.io/age v1.4.0
 	github.com/btcsuite/btcd/btcutil v1.2.0
-	github.com/dop251/goja v0.0.0-20261127213540-516d13cfa287
+	github.com/dop251/goja v0.0.0-20261203221755-2444fb574d84
 	github.com/evanw/esbuild v0.28.2
 	github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c
 	github.com/lewtec/lewkit v0.0.0-20261128145850-e1ad269e278a
