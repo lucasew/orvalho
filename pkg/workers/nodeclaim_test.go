@@ -15,7 +15,7 @@ import (
 func TestNodeClaims(t *testing.T) {
 	nodeRoot, claimsFile, claimsDir := nodeTestPaths()
 	if _, err := os.Stat(filepath.Join(nodeRoot, "parallel")); err != nil {
-		t.Skip("testdata/node missing; workspaced codebase apply")
+		t.Skip("testdata/node missing; modot codebase apply")
 	}
 	claims, err := readAllClaims(claimsFile, claimsDir)
 	if err != nil {
