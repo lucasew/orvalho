@@ -15,12 +15,19 @@
       "datasource": "github-releases"
     },
     {
+      "kind": "tool",
+      "ref": "github:lucasew/ci-status",
+      "depName": "lucasew/ci-status",
+      "currentValue": "0.3.0",
+      "datasource": "github-releases"
+    },
+    {
       "kind": "source",
       "ref": "github:nodejs/node",
       "depName": "nodejs/node",
       "packageName": "https://github.com/nodejs/node",
-      "currentValue": "v24.22.2",
-      "currentDigest": "f7f273a9bb6445f6f7fb6349105e7532972045fb",
+      "currentValue": "v24.11.0",
+      "currentDigest": "3a6b2fa5cf599ae579eb07f4d2977592b4d64ce0",
       "datasource": "git-refs"
     },
     {
@@ -32,6 +39,13 @@
     },
     {
       "kind": "tool",
+      "ref": "mise:go:golang.org/x/vuln/cmd/govulncheck",
+      "depName": "",
+      "currentValue": "1.8.0",
+      "datasource": ""
+    },
+    {
+      "kind": "tool",
       "ref": "registry:biome",
       "depName": "biomejs/biome",
       "currentValue": "2.5.12",
@@ -40,10 +54,31 @@
     },
     {
       "kind": "tool",
+      "ref": "registry:mise",
+      "depName": "jdx/mise",
+      "currentValue": "2026.9.5",
+      "datasource": "github-releases"
+    },
+    {
+      "kind": "tool",
       "ref": "registry:nodejs",
       "depName": "",
       "currentValue": "v26.8.1",
       "datasource": ""
+    },
+    {
+      "kind": "tool",
+      "ref": "registry:patlint",
+      "depName": "lewtec/patlint",
+      "currentValue": "0.0.1",
+      "datasource": "github-releases"
+    },
+    {
+      "kind": "tool",
+      "ref": "registry:resvg",
+      "depName": "linebender/resvg",
+      "currentValue": "0.48.1",
+      "datasource": "github-releases"
     },
     {
       "kind": "tool",

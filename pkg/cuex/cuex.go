@@ -1,4 +1,4 @@
-// Package cuex loads Orvalho CUE configuration (contapila/workspaced style).
+// Package cuex loads Orvalho CUE configuration (modot style).
 //
 // Embedded preludes are unified with user instances. There is no cue.mod /
 // module system — only Compile + Unify + Validate. The live model is cue.Value;
@@ -214,7 +214,7 @@ func loadRaw(instance []byte, instanceName, rolePrelude string) (*Config, error)
 		return nil, fmt.Errorf("cuex: read %s: %w", rolePrelude, err)
 	}
 
-	// Contapila-style: compile fragments and unify.
+	// Modot-style: compile fragments and unify.
 	// Definitions in common must be visible to role+user. We concatenate common
 	// definitions into one compilation unit with role schema and user data.
 	//

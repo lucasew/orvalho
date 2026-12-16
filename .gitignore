@@ -1,4 +1,4 @@
-# Node.js tests placed by workspaced (mise run node-tests:sync)
+# Node.js tests placed by modot (modot codebase apply)
 /testdata/node/
 
 # Build outputs
