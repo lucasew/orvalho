@@ -8,7 +8,7 @@ import (
 	"strings"
 
 	"filippo.io/age"
-	"github.com/btcsuite/btcd/btcutil/bech32"
+	"github.com/btcsuite/btcd/address/v2/bech32"
 	"github.com/stellar/go/exp/crypto/derivation"
 	"github.com/tyler-smith/go-bip39"
 	"golang.org/x/crypto/ssh"
