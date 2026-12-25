@@ -8,7 +8,7 @@ require (
 	github.com/btcsuite/btcd/address/v2 v2.0.1
 	github.com/dop251/goja v0.0.0-20261220122146-9812e7653544
 	github.com/evanw/esbuild v0.28.2
-	github.com/fetchurl/fetchurl v0.0.0-20261126183759-6078723f370c
+	github.com/fetchurl/fetchurl v0.0.0-20261223111654-e297655ec475
 	github.com/lewtec/lewkit v0.0.0-20261219144450-33791a041d4f
 	github.com/stellar/go v0.0.0-20251023205731-8cd5ab33bcdd
 	github.com/tetratelabs/wazero v1.12.0
